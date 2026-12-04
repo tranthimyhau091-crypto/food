@@ -1,0 +1,1 @@
+console.log("Website Food Recommendation đã hoạt động!");
